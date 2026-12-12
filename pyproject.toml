@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "maths-workshop"
+version = "1.0.0"
+description = "A general maths tutor with an original, locally checked Pure 1 practice pack."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+maths-workshop = "workshop.cli:main"
+
+[tool.setuptools]
+packages = ["workshop"]
+
+[tool.setuptools.package-data]
+workshop = ["data/*.json", "data/*.svg"]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B"]

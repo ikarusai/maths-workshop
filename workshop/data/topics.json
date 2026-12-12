@@ -1,0 +1,521 @@
+[
+  {
+    "id": "fractions",
+    "title": "Fractions and ratios",
+    "area": "Arithmetic",
+    "level": "school",
+    "aliases": [
+      "fractions and ratios",
+      "ratio",
+      "arithmetic"
+    ],
+    "reference": null,
+    "idea": "A fraction refers to a particular whole. Identify that whole again whenever it changes.",
+    "example": "A roll has 18 m of ribbon. You use one third of it, then half the remainder. How many metres remain?",
+    "steps": [
+      {
+        "label": "First remainder",
+        "line": "18 − 18/3 = 12 m",
+        "why": "The first cut removes one of three equal parts of the original roll.",
+        "hint": "Find the length after the first cut.",
+        "check": {
+          "kind": "quantity",
+          "value": "12",
+          "verify": "Subtract one third of the original length.",
+          "unit": "m"
+        }
+      },
+      {
+        "label": "Final remainder",
+        "line": "12/2 = 6 m",
+        "why": "Half of the new length is kept when the other half is used.",
+        "hint": "The second fraction acts on the remainder.",
+        "check": {
+          "kind": "quantity",
+          "value": "6",
+          "verify": "Check the whole on which the second fraction acts.",
+          "unit": "m"
+        }
+      }
+    ],
+    "mistake": "Taking both fractions of the original 18 m uses the wrong whole for the second cut.",
+    "try": "A 30 m roll loses one fifth, then one quarter of what remains. How much remains?"
+  },
+  {
+    "id": "algebra",
+    "title": "Quadratics and inequalities",
+    "area": "Algebra",
+    "level": "school / sixth form",
+    "aliases": [
+      "quadratics",
+      "quadratic",
+      "inequalities",
+      "algebra/quadratics",
+      "quadratic inequalities"
+    ],
+    "reference": "P1.3 §1.3–1.7",
+    "idea": "Roots split the number line into regions where a polynomial keeps its sign.",
+    "example": "When is x² − 9x + 14 negative?",
+    "steps": [
+      {
+        "label": "Boundary roots",
+        "line": "x = 2 or x = 7",
+        "why": "The quadratic factors as (x − 2)(x − 7). Its sign can change only at its zeros.",
+        "hint": "Look for two factors whose constant terms multiply to 14.",
+        "check": {
+          "kind": "roots",
+          "value": "2,7",
+          "verify": "Substitute each root into the quadratic."
+        }
+      },
+      {
+        "label": "Solution interval",
+        "line": "2 < x < 7, or (2,7)",
+        "why": "Between the roots the two factors have opposite signs. At either root the value is zero.",
+        "hint": "Test one point between the roots, then test a boundary.",
+        "check": {
+          "kind": "interval",
+          "value": "(2,7)",
+          "verify": "Use a sign check and the word negative."
+        }
+      }
+    ],
+    "mistake": "Including a root would include a point where the expression equals zero.",
+    "try": "For what interval is x² − 2x − 8 non-positive?"
+  },
+  {
+    "id": "graphs",
+    "title": "Graphs and straight lines",
+    "area": "Graphs and coordinate geometry",
+    "level": "school / sixth form",
+    "aliases": [
+      "graph",
+      "coordinate geometry",
+      "straight lines",
+      "graph transformations",
+      "transformations"
+    ],
+    "reference": "P1.3 §1.11–1.12, §2.1–2.2",
+    "idea": "In f(x − a), the input of f reaches its old value when the new x is a units larger.",
+    "example": "The turning point of y = f(x) is (−2,5). Find the turning point of y = f(x − 6).",
+    "steps": [
+      {
+        "label": "New horizontal coordinate",
+        "line": "x − 6 = −2 gives x = 4",
+        "why": "The input to f must still equal the old horizontal coordinate at the turning point.",
+        "hint": "Set the new input equal to the old input.",
+        "check": {
+          "kind": "number",
+          "value": "4",
+          "verify": "Substitute the new x into x − 6."
+        }
+      },
+      {
+        "label": "New turning point",
+        "line": "(4,5)",
+        "why": "The function returns the old height when it receives the old input.",
+        "hint": "Decide whether anything has been added to the output.",
+        "check": {
+          "kind": "pair",
+          "value": "4,5",
+          "verify": "Check each coordinate separately."
+        }
+      }
+    ],
+    "mistake": "Moving the graph left because the formula contains a minus sign reverses the input change.",
+    "try": "A crest is at (3,8). Where is it on y = f(x + 5)?"
+  },
+  {
+    "id": "trigonometry",
+    "title": "Angles, arcs and sectors",
+    "area": "Trigonometry",
+    "level": "school / sixth form",
+    "aliases": [
+      "trig",
+      "radians",
+      "sectors",
+      "arc length"
+    ],
+    "reference": "P1.3 §3.1–3.3",
+    "idea": "A radian measures an angle by comparing its arc length with the radius.",
+    "example": "A radius of 10 cm sweeps out an arc of 13 cm. Find the angle and the sector area.",
+    "steps": [
+      {
+        "label": "Angle",
+        "line": "θ = 13/10 rad",
+        "why": "Arc length equals radius times angle when the angle is in radians.",
+        "hint": "Divide arc length by radius.",
+        "check": {
+          "kind": "quantity",
+          "value": "13/10",
+          "verify": "Use s = rθ.",
+          "unit": "rad"
+        }
+      },
+      {
+        "label": "Area",
+        "line": "A = 10×13/2 = 65 cm²",
+        "why": "Eliminating θ from A = r²θ/2 gives A = rs/2.",
+        "hint": "Use half the radius times the curved edge length.",
+        "check": {
+          "kind": "quantity",
+          "value": "65",
+          "verify": "Check for square units.",
+          "unit": "cm^2"
+        }
+      }
+    ],
+    "mistake": "Substituting degrees into s = rθ changes the numerical result.",
+    "try": "A sector of radius 12 cm has area 54 cm². Find its angle."
+  },
+  {
+    "id": "differentiation",
+    "title": "Derivatives and tangents",
+    "area": "Calculus",
+    "level": "sixth form / introductory university",
+    "aliases": [
+      "derivatives",
+      "calculus",
+      "tangents",
+      "tangent",
+      "derivative"
+    ],
+    "reference": "P1.3 §4.1–4.3",
+    "idea": "The derivative gives a slope at each input. A tangent also needs a point on the original curve.",
+    "example": "Find the tangent to f(x) = x³ + 4x − 2 at x = 2.",
+    "steps": [
+      {
+        "label": "Derivative",
+        "line": "f′(x) = 3x² + 4",
+        "why": "The power rule lowers the exponent by one. A constant contributes no change.",
+        "hint": "Differentiate each term before substituting x = 2.",
+        "check": {
+          "kind": "polynomial",
+          "value": "3x^2+4",
+          "verify": "Apply the power rule term by term."
+        },
+        "lhs": [
+          "f'(x)",
+          "dy/dx",
+          "f'",
+          "y'"
+        ]
+      },
+      {
+        "label": "Slope",
+        "line": "f′(2) = 16",
+        "why": "Substitution into the derivative selects the slope at this one input.",
+        "hint": "Use the derivative at 2 for the slope.",
+        "check": {
+          "kind": "number",
+          "value": "16",
+          "verify": "Substitute x = 2 into the derivative."
+        },
+        "lhs": [
+          "f'(2)",
+          "m"
+        ]
+      },
+      {
+        "label": "Height",
+        "line": "f(2) = 14",
+        "why": "The point lies on the original curve. Its height comes from f.",
+        "hint": "Use f itself to find the height.",
+        "check": {
+          "kind": "number",
+          "value": "14",
+          "verify": "Evaluate the original function."
+        },
+        "lhs": [
+          "f(2)"
+        ]
+      },
+      {
+        "label": "Tangent RHS",
+        "line": "y = 16(x − 2) + 14 = 16x − 18",
+        "why": "Point-slope form fixes the slope and makes the line pass through (2,14).",
+        "hint": "Build a line that has the slope you found and passes through the point.",
+        "check": {
+          "kind": "polynomial",
+          "value": "16x-18",
+          "verify": "Substitute the point and check the slope."
+        },
+        "lhs": [
+          "y"
+        ]
+      }
+    ],
+    "mistake": "Using the derivative as the height mixes up two different quantities.",
+    "try": "Find the tangent to g(x) = 2x³ − x + 3 at x = 1."
+  },
+  {
+    "id": "integration",
+    "title": "Antiderivatives and initial conditions",
+    "area": "Calculus",
+    "level": "sixth form / introductory university",
+    "aliases": [
+      "integrals",
+      "antiderivatives",
+      "integral",
+      "indefinite integration"
+    ],
+    "reference": "P1.3 §5.1–5.2",
+    "idea": "Integration recovers a family of functions with the same derivative. A point can select one member.",
+    "example": "The derivative of a curve is 6x − 4. Its height at x = 3 is 20. Find the curve.",
+    "steps": [
+      {
+        "label": "General family",
+        "line": "f(x) = 3x² − 4x + C",
+        "why": "Differentiation returns 6x − 4 for every constant C.",
+        "hint": "Reverse the power rule and keep a free constant.",
+        "check": {
+          "kind": "family",
+          "value": "3x^2-4x",
+          "verify": "Differentiate and account for all constants."
+        },
+        "lhs": [
+          "f(x)",
+          "y"
+        ]
+      },
+      {
+        "label": "Constant",
+        "line": "C = 20 − (27 − 12) = 5",
+        "why": "The supplied point imposes f(3) = 20.",
+        "hint": "Substitute into the newly integrated function.",
+        "check": {
+          "kind": "number",
+          "value": "5",
+          "verify": "Use the given height at x = 3."
+        },
+        "lhs": [
+          "c"
+        ]
+      },
+      {
+        "label": "Curve",
+        "line": "f(x) = 3x² − 4x + 5",
+        "why": "Substituting C fixes the only freedom in the antiderivative.",
+        "hint": "Replace the arbitrary constant with the value from the point.",
+        "check": {
+          "kind": "polynomial",
+          "value": "3x^2-4x+5",
+          "verify": "Differentiate and check the given point."
+        },
+        "lhs": [
+          "f(x)",
+          "y"
+        ]
+      }
+    ],
+    "mistake": "Applying the point to the derivative uses a height as if it were a slope.",
+    "try": "If h′(x) = 8x + 3 and h(2) = 7, find h."
+  },
+  {
+    "id": "geometry",
+    "title": "Lengths and right triangles",
+    "area": "Geometry",
+    "level": "school",
+    "aliases": [
+      "triangles",
+      "pythagoras",
+      "lengths"
+    ],
+    "reference": null,
+    "idea": "In a right triangle the square on the side opposite the right angle has the same area as the other two squares together.",
+    "example": "A right triangular brace has perpendicular legs 9 cm and 12 cm. How long is the diagonal?",
+    "steps": [
+      {
+        "label": "Squared length",
+        "line": "d² = 9² + 12² = 225",
+        "why": "The diagonal is opposite the right angle, so it is the hypotenuse.",
+        "hint": "Identify the two legs that meet at a right angle.",
+        "check": {
+          "kind": "number",
+          "value": "225",
+          "verify": "Square the legs before adding."
+        }
+      },
+      {
+        "label": "Length",
+        "line": "d = 15 cm",
+        "why": "A physical length is the positive square root of its square.",
+        "hint": "Undo the square and give a length unit.",
+        "check": {
+          "kind": "quantity",
+          "value": "15",
+          "verify": "Square the result as a check.",
+          "unit": "cm"
+        }
+      }
+    ],
+    "mistake": "Adding the two legs gives a path around the corner rather than the direct diagonal.",
+    "try": "A right triangle has hypotenuse 17 cm and one leg 8 cm. Find the other leg.",
+    "diagram": "right-triangle.svg"
+  },
+  {
+    "id": "probability",
+    "title": "Conditional probability",
+    "area": "Probability",
+    "level": "school / introductory university",
+    "aliases": [
+      "conditional probability",
+      "bayes",
+      "probabilities"
+    ],
+    "reference": null,
+    "idea": "Conditioning changes which outcomes you are counting. Keep only outcomes satisfying the condition.",
+    "example": "A tray has 8 striped tiles, of which 3 are blue, and 6 plain tiles, of which 4 are blue. A randomly chosen tile is blue. What is the chance it is striped?",
+    "steps": [
+      {
+        "label": "Conditioned total",
+        "line": "3 + 4 = 7",
+        "why": "Learning that the tile is blue removes every non-blue tile from the sample space.",
+        "hint": "Count all blue tiles, regardless of pattern.",
+        "check": {
+          "kind": "number",
+          "value": "7",
+          "verify": "List the two disjoint groups of blue tiles."
+        }
+      },
+      {
+        "label": "Conditional probability",
+        "line": "3/7",
+        "why": "Three of the seven equally likely blue tiles are striped.",
+        "hint": "Use the number of eligible striped tiles as the numerator.",
+        "check": {
+          "kind": "number",
+          "value": "3/7",
+          "verify": "Divide the favourable blue count by the total blue count."
+        }
+      }
+    ],
+    "mistake": "Dividing by eight answers the reversed conditional question.",
+    "try": "Using the same tray, what is the probability of blue given that the tile is plain?"
+  },
+  {
+    "id": "statistics",
+    "title": "Means and weighted summaries",
+    "area": "Statistics",
+    "level": "school / introductory university",
+    "aliases": [
+      "stats",
+      "mean",
+      "weighted mean",
+      "statistics"
+    ],
+    "reference": null,
+    "idea": "A combined mean is total divided by count. Group sizes tell you how much each group contributes.",
+    "example": "Four samples average 11 units and six other samples average 16 units. Find the combined mean.",
+    "steps": [
+      {
+        "label": "Combined total",
+        "line": "4×11 + 6×16 = 140",
+        "why": "Multiplying each mean by its group size reconstructs the underlying total.",
+        "hint": "Recover the two totals before averaging.",
+        "check": {
+          "kind": "number",
+          "value": "140",
+          "verify": "Compute the contribution from each group."
+        }
+      },
+      {
+        "label": "Combined mean",
+        "line": "140/10 = 14",
+        "why": "All ten observations have equal weight in the combined group.",
+        "hint": "Count observations across both groups.",
+        "check": {
+          "kind": "number",
+          "value": "14",
+          "verify": "Divide the combined total by the combined count."
+        }
+      }
+    ],
+    "mistake": "Averaging 11 and 16 gives each group equal weight despite its different size.",
+    "try": "Two groups of sizes 3 and 7 average 8 and 12. Find their combined mean."
+  },
+  {
+    "id": "linear-algebra",
+    "title": "Linear maps and eigenvectors",
+    "area": "Linear algebra",
+    "level": "introductory university",
+    "aliases": [
+      "matrices",
+      "eigenvectors",
+      "eigenvalues",
+      "linear algebra"
+    ],
+    "reference": null,
+    "idea": "An eigenvector is nonzero and is sent by a linear map to a scalar multiple of itself.",
+    "example": "For A with rows (4,1) and (2,3), test v = (1,1) and find its eigenvalue.",
+    "steps": [
+      {
+        "label": "Image of v",
+        "line": "Av = (5,5)",
+        "why": "Each output component is the dot product of a matrix row with v.",
+        "hint": "Compute each row's contribution independently.",
+        "check": {
+          "kind": "pair",
+          "value": "5,5",
+          "verify": "Multiply A by v row by row."
+        }
+      },
+      {
+        "label": "Eigenvalue",
+        "line": "λ = 5",
+        "why": "Since v is nonzero and Av = 5v, the scalar is its eigenvalue.",
+        "hint": "Compare both components with the same scalar multiple of v.",
+        "check": {
+          "kind": "number",
+          "value": "5",
+          "verify": "Check Av = λv in both coordinates."
+        }
+      }
+    ],
+    "mistake": "A scalar that fits just one coordinate does not establish the eigenvector relation.",
+    "try": "Test (1,−2) with the same matrix."
+  },
+  {
+    "id": "limits",
+    "title": "Limits at a removable gap",
+    "area": "Analysis",
+    "level": "introductory university",
+    "aliases": [
+      "limits",
+      "limit",
+      "continuity"
+    ],
+    "reference": null,
+    "idea": "A limit describes nearby values. The value at the target itself can be missing.",
+    "example": "Find the limit as x tends to 5 of (x² − 25)/(x − 5).",
+    "steps": [
+      {
+        "label": "Nearby expression and domain",
+        "line": "x + 5 for x ≠ 5",
+        "why": "Factor the numerator. Cancellation requires the denominator to be nonzero.",
+        "hint": "Factor first and keep the original exclusion.",
+        "check": {
+          "kind": "restricted",
+          "value": "x+5",
+          "verify": "Check the original denominator.",
+          "exclude": [
+            "5"
+          ]
+        }
+      },
+      {
+        "label": "Limit",
+        "line": "10",
+        "why": "The linear expression approaches 10 from both sides even though the original quotient has a gap.",
+        "hint": "Evaluate the continuous nearby expression at the target.",
+        "check": {
+          "kind": "number",
+          "value": "10",
+          "verify": "Compare approaches from the left and the right."
+        }
+      }
+    ],
+    "mistake": "Calling the original quotient equal to 10 at x = 5 removes its hole.",
+    "try": "Find the limit as x tends to 3 of (x² − 9)/(x − 3)."
+  }
+]

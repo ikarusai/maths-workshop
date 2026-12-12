@@ -1,0 +1,320 @@
+{
+  "id": "edexcel-ial-wma11-v1",
+  "title": "Pearson Edexcel International AS/A Level Mathematics · Pure Mathematics 1",
+  "code": "WMA11/01",
+  "authority": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Mathematics/2018/Specification-and-Sample-Assessment/international-a-level-maths-spec.pdf#page=18",
+  "items": [
+    {
+      "id": "gate-window",
+      "topic": "algebra",
+      "template": "quadratic-window",
+      "specification": "1.5, 1.7",
+      "question": "For which x is 2x² − 7x − 15 ≤ 0? Give one interval.",
+      "check": {
+        "kind": "interval",
+        "value": "[-3/2,5]",
+        "verify": "Factor the quadratic, test an interior point and substitute both endpoints."
+      },
+      "working": [
+        "The factors are (2x + 3)(x − 5), since their cross terms add to −7x.",
+        "The factors change sign at −3/2 and 5. Between them one is positive and one is negative.",
+        "The product is zero at both boundaries, which ≤ permits. The interval is [−3/2, 5]."
+      ]
+    },
+    {
+      "id": "crossing-heights",
+      "topic": "algebra",
+      "template": "intersections",
+      "specification": "1.5, 1.6",
+      "question": "A curve has height 2x² − x − 9 and a line has height 4x + 3. Find all horizontal coordinates where their heights match. Give a comma-separated set.",
+      "check": {
+        "kind": "roots",
+        "value": "-3/2,4",
+        "verify": "Substitute each candidate into both original heights and compare."
+      },
+      "working": [
+        "Equality of heights gives 2x² − 5x − 12 = 0 after subtracting the line.",
+        "The left side factors as (2x + 3)(x − 4). A product is zero if either factor is zero.",
+        "The two horizontal coordinates are −3/2 and 4."
+      ]
+    },
+    {
+      "id": "one-contact",
+      "topic": "algebra",
+      "template": "double-root",
+      "specification": "1.3, 1.4",
+      "question": "The graph of y = 3x² − 18x + k touches the horizontal axis once. Find k.",
+      "check": {
+        "kind": "number",
+        "value": "27",
+        "verify": "Complete the square and inspect the height at the vertex."
+      },
+      "working": [
+        "Touching once gives a repeated real root, so the discriminant must vanish.",
+        "Here b² − 4ac = 324 − 12k. Setting this to zero gives k = 27.",
+        "Then y = 3(x − 3)², which has just one zero."
+      ]
+    },
+    {
+      "id": "missing-input",
+      "topic": "graphs",
+      "template": "reciprocal-domain",
+      "specification": "1.11, 1.12",
+      "question": "Let f(t) = 7/t. Simplify (x − 2)f(x − 2) + 3x and give its original domain. Write expression | x!=a.",
+      "check": {
+        "kind": "restricted",
+        "value": "3x+7",
+        "exclude": [
+          "2"
+        ],
+        "verify": "Look at the denominator before cancelling. Test the excluded input in the original formula."
+      },
+      "working": [
+        "The input x − 2 cannot be zero because f divides by its input. Hence x ≠ 2.",
+        "For allowed inputs (x − 2)·7/(x − 2) equals 7.",
+        "The same graph is described by 3x + 7 with x ≠ 2. Filling in the missing point would change the graph."
+      ]
+    },
+    {
+      "id": "slide-vertex",
+      "topic": "graphs",
+      "template": "translated-feature",
+      "specification": "1.3, 1.12",
+      "question": "The graph of y = (x + 4)² − 3 moves 7 units to the right. Where is the new vertex? Give (x,y).",
+      "check": {
+        "kind": "pair",
+        "value": "3,-3",
+        "verify": "Find the vertex before translating and move only its horizontal coordinate."
+      },
+      "working": [
+        "The square is smallest when x + 4 = 0, so the original vertex is (−4, −3).",
+        "A translation to the right adds 7 to each horizontal coordinate and keeps its height.",
+        "The new vertex is (3, −3)."
+      ]
+    },
+    {
+      "id": "line-crossing",
+      "topic": "graphs",
+      "template": "perpendicular-line",
+      "specification": "2.1, 2.2",
+      "question": "A line through (4, −1) is perpendicular to 2x − 5y = 10. Give the right-hand side in y = … .",
+      "check": {
+        "kind": "polynomial",
+        "value": "9-5x/2",
+        "verify": "Check the product of the two slopes and substitute the given point."
+      },
+      "working": [
+        "Rearranging the supplied line gives slope 2/5. The perpendicular slope is −5/2.",
+        "The point-slope form gives y + 1 = (−5/2)(x − 4).",
+        "Expanding and subtracting 1 gives y = 9 − 5x/2."
+      ]
+    },
+    {
+      "id": "brass-arc",
+      "topic": "trigonometry",
+      "template": "rounded-arc",
+      "specification": "3.2",
+      "question": "A brass arc has radius 5.7 m and subtends 1.28 radians. Give its length in metres to two decimal places, with the unit.",
+      "check": {
+        "kind": "quantity",
+        "value": "7.296",
+        "unit": "m",
+        "places": 2,
+        "verify": "Use radians in s = rθ, check the unit of length, then round once."
+      },
+      "working": [
+        "An angle of one radian subtends one radius of arc length, so s = rθ.",
+        "Multiplication gives 5.7 × 1.28 = 7.296 metres.",
+        "The third decimal is 6. To two decimal places the answer is 7.30 m."
+      ]
+    },
+    {
+      "id": "fan-angle",
+      "topic": "trigonometry",
+      "template": "recover-angle",
+      "specification": "3.2",
+      "question": "A circular fan covers a sector of area 56 cm² inside a circle of radius 8 cm. Find the angle in radians. Include rad.",
+      "check": {
+        "kind": "quantity",
+        "value": "7/4",
+        "unit": "rad",
+        "verify": "Reinsert the angle into the sector-area formula."
+      },
+      "working": [
+        "A sector of angle θ radians occupies θ/(2π) of the circle, so A = r²θ/2.",
+        "Therefore 56 = 32θ and θ = 7/4 rad."
+      ]
+    },
+    {
+      "id": "tile-edge",
+      "topic": "trigonometry",
+      "template": "sector-boundary",
+      "specification": "3.2",
+      "question": "A sector tile has radius 6 cm and perimeter 34 cm. Find the tile's area in cm², including the unit.",
+      "check": {
+        "kind": "quantity",
+        "value": "66",
+        "unit": "cm^2",
+        "verify": "Subtract the two radii before using the arc length."
+      },
+      "working": [
+        "The curved edge has length 34 − 2×6 = 22 cm.",
+        "Since s = rθ and A = r²θ/2, eliminating θ gives A = rs/2.",
+        "The area is 6×22/2 = 66 cm²."
+      ]
+    },
+    {
+      "id": "tangent-at-minus-one",
+      "topic": "differentiation",
+      "template": "tangent",
+      "specification": "4.2, 4.3",
+      "question": "At x = −1 on y = 2x³ − 7x + 5, find the tangent. Give the right-hand side in y = … .",
+      "check": {
+        "kind": "polynomial",
+        "value": "9-x",
+        "verify": "Use the original curve for the point and its derivative for the slope."
+      },
+      "working": [
+        "Differentiating term by term gives y′ = 6x² − 7, so the tangent slope at −1 is −1.",
+        "The original curve has height −2 + 7 + 5 = 10 there.",
+        "Through (−1, 10), y − 10 = −(x + 1). Hence y = 9 − x."
+      ]
+    },
+    {
+      "id": "normal-on-axis",
+      "topic": "differentiation",
+      "template": "normal",
+      "specification": "4.2, 4.3",
+      "question": "Find the normal to y = x² − 5x + 4 at x = 4. Give the right-hand side in y = … .",
+      "check": {
+        "kind": "polynomial",
+        "value": "(4-x)/3",
+        "verify": "Substitute the point and check that the two finite slopes multiply to −1."
+      },
+      "working": [
+        "The point is (4, 0). Differentiation gives y′ = 2x − 5, so the tangent slope there is 3.",
+        "The perpendicular normal has slope −1/3.",
+        "Through (4, 0) its equation is y = −(x − 4)/3."
+      ]
+    },
+    {
+      "id": "two-gradients",
+      "topic": "differentiation",
+      "template": "given-gradient",
+      "specification": "4.2, 4.3",
+      "question": "Where does y = x³/3 − 4x² + 15x have gradient 3? Give all x values as a comma-separated set.",
+      "check": {
+        "kind": "roots",
+        "value": "2,6",
+        "verify": "Check each candidate in the derivative, and account for both roots of the quadratic."
+      },
+      "working": [
+        "The gradient function is x² − 8x + 15.",
+        "Equating it to 3 gives x² − 8x + 12 = (x − 2)(x − 6) = 0.",
+        "Both x = 2 and x = 6 give the requested gradient."
+      ]
+    },
+    {
+      "id": "restore-a-curve",
+      "topic": "integration",
+      "template": "initial-point",
+      "specification": "5.1, 5.2",
+      "question": "A curve has derivative 12x² − 4x + 3 and passes through (−1, 6). Give its equation as a polynomial in x, without y = .",
+      "check": {
+        "kind": "polynomial",
+        "value": "4x^3-2x^2+3x+15",
+        "verify": "Differentiate your curve and then check its value at −1."
+      },
+      "working": [
+        "Integrating term by term gives f(x) = 4x³ − 2x² + 3x + C. Differentiating recovers the supplied derivative.",
+        "The point imposes 6 = −4 − 2 − 3 + C, so C = 15.",
+        "The curve is f(x) = 4x³ − 2x² + 3x + 15."
+      ]
+    },
+    {
+      "id": "all-primitives",
+      "topic": "integration",
+      "template": "free-constant",
+      "specification": "5.1, 5.2",
+      "question": "Give the full family of antiderivatives of 9x² + 8x − 6. Use C for the arbitrary additive constant.",
+      "check": {
+        "kind": "family",
+        "value": "3x^3+4x^2-6x",
+        "verify": "Differentiate the candidate and check that it represents all constant shifts."
+      },
+      "working": [
+        "Reversing the power rule gives 3x³, 4x² and −6x, respectively.",
+        "Constants have zero derivative, so every solution is 3x³ + 4x² − 6x + C."
+      ]
+    },
+    {
+      "id": "two-conditions",
+      "topic": "integration",
+      "template": "two-initial-conditions",
+      "specification": "4.1, 5.1, 5.2",
+      "question": "A curve obeys f″(x) = 12x, f′(1) = 1 and f(2) = 1. Find f(x) as a polynomial.",
+      "check": {
+        "kind": "polynomial",
+        "value": "2x^3-5x-5",
+        "verify": "Differentiate twice and check each initial condition at its own input."
+      },
+      "working": [
+        "Integrating once gives f′(x) = 6x² + A. The slope condition gives 1 = 6 + A, so A = −5.",
+        "Integrating again gives f(x) = 2x³ − 5x + B. This new constant is independent of A.",
+        "Using f(2) gives 1 = 16 − 10 + B, so B = −5. The curve is 2x³ − 5x − 5."
+      ]
+    }
+  ],
+  "variants": {
+    "algebra": [
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        11
+      ]
+    ],
+    "graphs": [
+      [
+        6,
+        5
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    "trigonometry": [
+      [
+        7,
+        3
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    "differentiation": [
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "integration": [
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        11
+      ]
+    ]
+  }
+}

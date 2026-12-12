@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.venv/
+.maths-workshop/
+*.sqlite3*
+*.egg-info/
+build/
+dist/
+.DS_Store

@@ -1,0 +1,222 @@
+{
+  "checked": "2026-12-12",
+  "records": [
+    {
+      "id": "pearson-p1",
+      "title": "Pearson IAL Mathematics specification",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/Mathematics/2018/Specification-and-Sample-Assessment/international-a-level-maths-spec.pdf#page=18",
+      "why": "Pearson defines the contents of P1 here. The unit content tables begin on PDF page 20.",
+      "course": "ial",
+      "kind": "specification",
+      "topics": [
+        "algebra",
+        "graphs",
+        "trigonometry",
+        "differentiation",
+        "integration"
+      ]
+    },
+    {
+      "id": "sme-tangent",
+      "title": "Save My Exams · gradients, tangents and normals",
+      "url": "https://www.savemyexams.com/international-a-level/maths/edexcel/20/pure-1/revision-notes/differentiation/differentiation/gradients-tangents-and-normals/",
+      "why": "This public topic page connects local gradient to a line through a point and signposts a worked example.",
+      "course": "ial",
+      "kind": "notes",
+      "topics": [
+        "differentiation"
+      ]
+    },
+    {
+      "id": "pmt-exercise",
+      "title": "Physics & Maths Tutor · Pure 1 exercise index",
+      "url": "https://www.physicsandmathstutor.com/maths-revision/solutionbanks/edexcel-ial-pure-mathematics-1/",
+      "why": "Use the chapter and exercise labels to locate a worked exercise from the IAL P1 book.",
+      "course": "ial",
+      "kind": "worked",
+      "topics": [
+        "algebra",
+        "graphs",
+        "trigonometry",
+        "differentiation",
+        "integration"
+      ]
+    },
+    {
+      "id": "sme-topics",
+      "title": "Save My Exams · IAL Pure 1 topics",
+      "url": "https://www.savemyexams.com/international-a-level/maths/edexcel/20/pure-1/",
+      "why": "This unit-level route leads to topic notes and practice. Some materials require an account.",
+      "course": "ial",
+      "kind": "notes",
+      "topics": [
+        "algebra",
+        "graphs",
+        "trigonometry",
+        "differentiation",
+        "integration"
+      ]
+    },
+    {
+      "id": "pmt-papers",
+      "title": "Physics & Maths Tutor · Pure 1 paper index",
+      "url": "https://www.physicsandmathstutor.com/a-level-maths-papers/c1-edexcel/",
+      "why": "Select the WMA11 section. This page also lists historical C12 and UK C1 materials.",
+      "course": "ial",
+      "kind": "index",
+      "topics": [
+        "algebra",
+        "graphs",
+        "trigonometry",
+        "differentiation",
+        "integration"
+      ]
+    },
+    {
+      "id": "sme-papers",
+      "title": "Save My Exams · IAL Unit P1 paper index",
+      "url": "https://www.savemyexams.com/international-a-level/maths/edexcel/past-papers/unit-p1/",
+      "why": "Year and full paper-code labels distinguish the standard and regional sittings.",
+      "course": "ial",
+      "kind": "index",
+      "topics": [
+        "algebra",
+        "graphs",
+        "trigonometry",
+        "differentiation",
+        "integration"
+      ]
+    },
+    {
+      "id": "regional-paper",
+      "title": "Pearson · June 2024 WMA11/01R question paper",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Mathematics/2018/Exam-materials/wma11-01r-que-20240510.pdf",
+      "why": "The cover identifies the regional paper. The checked question locator leads to the coordinate-geometry task.",
+      "course": "ial",
+      "kind": "paper",
+      "topics": [
+        "graphs"
+      ],
+      "code": "WMA11/01R",
+      "year": 2024,
+      "session": "june",
+      "sitting": "9 May 2024",
+      "locators": {
+        "7(a)": 16
+      },
+      "sha256": "aa94dc117a56b82dcc4226eb3f733cebb7cedd497674cfefbc52db44e3228a5d"
+    },
+    {
+      "id": "regional-scheme",
+      "title": "Pearson · June 2024 WMA11/01R mark scheme",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Mathematics/2018/Exam-materials/wma11-01r-rms-20240815.pdf",
+      "why": "The official results scheme identifies the same series and variant and labels the checked subpart.",
+      "course": "ial",
+      "kind": "scheme",
+      "topics": [
+        "graphs"
+      ],
+      "code": "WMA11/01R",
+      "year": 2024,
+      "session": "june",
+      "sitting": "9 May 2024",
+      "locators": {
+        "7(a)": 17
+      },
+      "sha256": "c1bbf1cc0ea3788e26cccd1ad611d3f0f736e0923d135175f982c351096f338b"
+    },
+    {
+      "id": "pearson-uk",
+      "title": "Pearson UK AS and A level Mathematics",
+      "url": "https://qualifications.pearson.com/en/qualifications/edexcel-a-levels/mathematics-2017.html",
+      "why": "Use this national qualification page to identify the UK specification and its assessment resources.",
+      "course": "uk",
+      "kind": "specification",
+      "topics": [
+        "algebra",
+        "graphs",
+        "trigonometry",
+        "differentiation",
+        "integration",
+        "probability",
+        "statistics"
+      ]
+    },
+    {
+      "id": "cambridge",
+      "title": "Cambridge International Mathematics 9709",
+      "url": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/",
+      "why": "Cambridge lists syllabuses by examination year, which matters when checking a unit.",
+      "course": "cambridge",
+      "kind": "specification",
+      "topics": [
+        "algebra",
+        "graphs",
+        "trigonometry",
+        "differentiation",
+        "integration",
+        "probability",
+        "statistics"
+      ]
+    },
+    {
+      "id": "aqa",
+      "title": "AQA A-level Mathematics 7357",
+      "url": "https://www.aqa.org.uk/subjects/mathematics/a-level/mathematics-7357/specification/specification-at-a-glance",
+      "why": "This official overview identifies the content and assessment structure for AQA 7357.",
+      "course": "aqa",
+      "kind": "specification",
+      "topics": [
+        "algebra",
+        "graphs",
+        "trigonometry",
+        "differentiation",
+        "integration",
+        "probability",
+        "statistics"
+      ]
+    },
+    {
+      "id": "standard-paper",
+      "title": "Pearson · June 2024 WMA11/01 question paper",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Mathematics/2018/Exam-materials/wma11-01-que-20240510.pdf",
+      "why": "This standard-variant question paper identifies the requested differentiation subpart.",
+      "course": "ial",
+      "kind": "paper",
+      "topics": [
+        "differentiation"
+      ],
+      "code": "WMA11/01",
+      "year": 2024,
+      "session": "june",
+      "sitting": "9 May 2024",
+      "locators": {
+        "7(a)": 18,
+        "7(a)(i)": 18,
+        "7(a)(ii)": 18
+      },
+      "sha256": "1387ba6053e09a179263379d68b10defac6576b4fc088c93998460a3f75286a8"
+    },
+    {
+      "id": "standard-scheme",
+      "title": "Pearson · June 2024 WMA11/01 official mark scheme",
+      "url": "https://qualifications.pearson.com/content/dam/pdf/International-Advanced-Level/Mathematics/2018/Exam-materials/wma11-01-rms-20240815.pdf",
+      "why": "This standard-variant official mark scheme identifies the requested differentiation subpart.",
+      "course": "ial",
+      "kind": "scheme",
+      "topics": [
+        "differentiation"
+      ],
+      "code": "WMA11/01",
+      "year": 2024,
+      "session": "june",
+      "sitting": "9 May 2024",
+      "locators": {
+        "7(a)": 17,
+        "7(a)(i)": 17,
+        "7(a)(ii)": 17
+      },
+      "sha256": "0631b45e30e5b792a93127a40a42bdf8b476eb04e4e433f7017e9192dce3820f"
+    }
+  ]
+}

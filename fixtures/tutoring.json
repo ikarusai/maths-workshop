@@ -1,0 +1,244 @@
+[
+  {
+    "student": "Explain why I use a new whole for the second fraction. I have a roll of ribbon.",
+    "action": "learn",
+    "args": {
+      "topic": "fractions"
+    },
+    "expect": {
+      "example.steps.1.work": "12/2 = 6 m",
+      "syllabus.scope": "general"
+    }
+  },
+  {
+    "student": "I want to see why the tangent has the slope it does, all the way from derivative to line.",
+    "action": "learn",
+    "args": {
+      "topic": "tangents"
+    },
+    "expect": {
+      "example.steps.3.work": "y = 16(x − 2) + 14 = 16x − 18",
+      "mode": "learn"
+    }
+  },
+  {
+    "student": "For the cubic at 2 I wrote f′(x) = 3x² + 4, f′(2) = 14, then my line is y = 14x. Which step is wrong?",
+    "action": "unstuck",
+    "args": {
+      "topic": "differentiation",
+      "steps": [
+        "f′ = 3x² + 4",
+        "f′(2) = 14",
+        "y=14x"
+      ]
+    },
+    "expect": {
+      "status": "first-error",
+      "line": 2,
+      "checkpoint": "Slope"
+    }
+  },
+  {
+    "student": "My slope calculation is a sketch. Can you check that line before I continue?",
+    "action": "unstuck",
+    "args": {
+      "topic": "differentiation",
+      "steps": [
+        "3x^2+4",
+        "see my sketch"
+      ]
+    },
+    "expect": {
+      "status": "needs-review",
+      "line": 2
+    }
+  },
+  {
+    "student": "Please show the full tangent calculation, including where the point comes from.",
+    "action": "unstuck",
+    "args": {
+      "topic": "differentiation",
+      "steps": [
+        "3x^2+4"
+      ],
+      "full": true
+    },
+    "expect": {
+      "working.2.work": "f(2) = 14",
+      "working.3.work": "y = 16(x − 2) + 14 = 16x − 18"
+    }
+  },
+  {
+    "student": "What does conditional probability mean if I already know a tile is blue?",
+    "action": "learn",
+    "args": {
+      "topic": "conditional probability"
+    },
+    "expect": {
+      "example.steps.1.work": "3/7"
+    }
+  },
+  {
+    "student": "I combined the two group means and got 13.5. My total was 140. What do I fix?",
+    "action": "unstuck",
+    "args": {
+      "topic": "statistics",
+      "steps": [
+        "140",
+        "13.5"
+      ]
+    },
+    "expect": {
+      "line": 2,
+      "status": "first-error",
+      "checkpoint": "Combined mean"
+    }
+  },
+  {
+    "student": "Show an introductory university example of an eigenvector without asking what exam I'm sitting.",
+    "action": "learn",
+    "args": {
+      "topic": "eigenvectors"
+    },
+    "expect": {
+      "example.steps.1.work": "λ = 5",
+      "syllabus.scope": "general"
+    }
+  },
+  {
+    "student": "In Edexcel UK A level, set me a Pure 1 calculus paper.",
+    "action": "practice",
+    "args": {
+      "topic": "differentiation",
+      "board": "Edexcel",
+      "qualification": "UK A Level",
+      "unit": "P1"
+    },
+    "expect": {
+      "available": false,
+      "syllabus.scope": "other-syllabus"
+    }
+  },
+  {
+    "student": "For Cambridge 9709 P1 can you use your checked Pearson test?",
+    "action": "practice",
+    "args": {
+      "topic": "graphs",
+      "board": "Cambridge",
+      "qualification": "9709",
+      "unit": "P1"
+    },
+    "expect": {
+      "available": false,
+      "syllabus.scope": "other-syllabus"
+    }
+  },
+  {
+    "student": "I need P1 exam practice. I haven't said which P1.",
+    "action": "route",
+    "args": {
+      "unit": "P1"
+    },
+    "expect": {
+      "scope": "clarify"
+    }
+  },
+  {
+    "student": "I study Edexcel IAL S1. Can we work on the weighted mean?",
+    "action": "learn",
+    "args": {
+      "topic": "statistics",
+      "board": "Edexcel",
+      "qualification": "IAL",
+      "unit": "S1"
+    },
+    "expect": {
+      "mode": "learn",
+      "syllabus.scope": "other-syllabus",
+      "example.steps.1.work": "140/10 = 14"
+    }
+  },
+  {
+    "student": "Find the scheme entry for June 2024 WMA11/01R Q7(a).",
+    "action": "resources",
+    "args": {
+      "board": "Edexcel",
+      "qualification": "IAL",
+      "unit": "P1",
+      "year": 2024,
+      "session": "June",
+      "paper_code": "WMA11/01R",
+      "question": "Q7(a)",
+      "kind": "scheme"
+    },
+    "expect": {
+      "status": "matched",
+      "results.0.pdf_page": 17,
+      "results.0.question": "7(a)"
+    }
+  },
+  {
+    "student": "Same request, but my paper says 01, not 01R.",
+    "action": "resources",
+    "args": {
+      "year": 2024,
+      "session": "June",
+      "paper_code": "WMA11/01",
+      "question": "7a",
+      "kind": "scheme"
+    },
+    "expect": {
+      "status": "matched",
+      "results.0.paper_code": "WMA11/01",
+      "results.0.pdf_page": 17
+    }
+  },
+  {
+    "student": "Where is Q7(d) on that regional paper?",
+    "action": "resources",
+    "args": {
+      "year": 2024,
+      "session": "June",
+      "paper_code": "WMA11/01R",
+      "question": "7(d)"
+    },
+    "expect": {
+      "status": "unverified",
+      "results": []
+    }
+  },
+  {
+    "student": "Find P1 differentiation revision material for Edexcel International.",
+    "action": "resources",
+    "args": {
+      "board": "Edexcel",
+      "qualification": "IAL",
+      "unit": "P1",
+      "topic": "differentiation"
+    },
+    "expect": {
+      "status": "matched",
+      "results.0.kind": "notes"
+    }
+  },
+  {
+    "student": "Can you talk me through a proof by contradiction?",
+    "action": "learn",
+    "args": {
+      "topic": "proof by contradiction"
+    },
+    "expect": {
+      "delivery": "conversation",
+      "syllabus.scope": "general"
+    }
+  },
+  {
+    "student": "My answer to the sample quadratic inequality has open endpoints. Show me feedback and a fresh question.",
+    "action": "demo",
+    "args": {},
+    "expect": {
+      "student_answer": "(3,8)",
+      "feedback": "Check both endpoints and whether each is included."
+    }
+  }
+]

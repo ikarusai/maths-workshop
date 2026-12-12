@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" role="img" aria-labelledby="name desc">
+  <title id="name">Right triangular brace</title>
+  <desc id="desc">A right angle joins a horizontal 12 cm leg and a vertical 9 cm leg. The diagonal has length d.</desc>
+  <path d="M58 165 L238 165 L58 30 Z M58 152 H71 V165" fill="none" stroke="#234561" stroke-width="3"/>
+  <g font-family="sans-serif" font-size="16" fill="#17334b"><text x="123" y="190">12 cm</text><text x="9" y="105">9 cm</text><text x="159" y="95">d</text></g>
+</svg>
